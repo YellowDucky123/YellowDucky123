@@ -5,7 +5,7 @@
 <p align="center"><b>Security and cryptography engineer</b> · Sydney, Australia</p>
 
 <p align="center">
-UNSW Computer Science (Security Engineering) graduate, Distinction.<br />
+UNSW Computer Science (Security Engineering) graduate.<br />
 I work on post-quantum signatures, zero-knowledge proofs and the systems code underneath them.<br />
 Currently building a home SOC lab: pfSense, Active Directory, Sysmon and Splunk.
 </p>
